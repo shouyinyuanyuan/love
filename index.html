@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>爱情音乐画廊 - 那些关于"我爱你"的歌</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Microsoft YaHei', 'Segoe UI', sans-serif;
+        }
+        
+        body {
+            background: #fff0f5;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            margin-bottom: 30px;
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            color: #e91e63;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            color: #666;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 25px;
+            padding: 20px 0;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 500px; /* 固定高度以适应竖版图片 */
+        }
+        
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+        
+        .card img {
+            width: auto;
+            height: 100%;
+            max-width: 100%;
+            object-fit: contain; /* 保持图片比例完整显示 */
+            display: block;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 20px;
+            color: #777;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 768px) {
+            .gallery {
+                grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            }
+            
+            .card {
+                height: 400px; /* 移动设备上调整高度 */
+            }
+            
+            h1 {
+                font-size: 2.2rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+            
+            .card {
+                height: 350px; /* 小屏幕上进一步调整高度 */
+            }
+            
+            h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>我爱你</h1>
+            <p class="subtitle">我爱你，这份深情犹如时光无法磨灭的印记，永恒且坚定。</p>
+            <p class="subtitle">SYY  LOVE  KYR  FOREVER</p>
+        </header>
+        
+        <div class="gallery">
+            <!-- 许晋豪 - 我爱你 -->
+            <div class="card" onclick="window.open('https://music.163.com/#/song?id=174790', '_blank')">
+                <img src="4301a9c4419c608da8fd660426a71cc4.jpg" alt="我爱你 - 许晋豪" onerror="this.src='https://via.placeholder.com/350x500/ff69b4/ffffff?text=我爱你+-+许晋豪'">
+            </div>
+            
+            <!-- 蔡健雅 - 红色高跟鞋 -->
+            <div class="card" onclick="window.open('https://music.163.com/#/song?id=208902', '_blank')">
+                <img src="5eb07f148bcf41882fcf1ab00f461be0.jpg" alt="红色高跟鞋 - 蔡健雅" onerror="this.src='https://via.placeholder.com/350x500/ff69b4/ffffff?text=红色高跟鞋+-+蔡健雅'">
+            </div>
+            
+            <!-- 杨丞琳 - 少年维特的烦恼 -->
+            <div class="card" onclick="window.open('https://music.163.com/#/song?id=316000', '_blank')">
+                <img src="2a02e6ff26132b1d17e58b99e5aff165.jpg" alt="少年维特的烦恼 - 杨丞琳" onerror="this.src='https://via.placeholder.com/350x500/ff69b4/ffffff?text=少年维特的烦恼+-+杨丞琳'">
+            </div>
+            
+            <!-- 杨巨刚 - 老鼠爱大米 -->
+            <div class="card" onclick="window.open('https://music.163.com/#/song?id=178734', '_blank')">
+                <img src="5b475c3093013b6633139a8223d249be.jpg" alt="老鼠爱大米 - 杨巨刚" onerror="this.src='https://via.placeholder.com/350x500/ff69b4/ffffff?text=老鼠爱大米+-+杨巨刚'">
+            </div>
+            
+            <!-- 曹格/卓文萱 - 梁山伯与朱丽叶 -->
+            <div class="card" onclick="window.open('https://music.163.com/#/song?id=327736', '_blank')">
+                <img src="383b3400df20488000e5751e71a93787.jpg" alt="梁山伯与朱丽叶 - 曹格/卓文萱" onerror="this.src='https://via.placeholder.com/350x500/ff69b4/ffffff?text=梁山伯与朱丽叶+-+曹格/卓文萱'">
+            </div>
+            
+            <!-- 布衣乐队 - 我爱你亲爱的姑娘 -->
+            <div class="card" onclick="window.open('https://music.163.com/#/song?id=27731261', '_blank')">
+                <img src="c0f275eaa90827a28be30e41bdc8fa29.jpg" alt="我爱你亲爱的姑娘 - 布衣乐队" onerror="this.src='https://via.placeholder.com/350x500/ff69b4/ffffff?text=我爱你亲爱的姑娘+-+布衣乐队'">
+            </div>
+        </div>
+        
+        <footer>
+            <p>by宋宇洋</p>
+        </footer>
+    </div>
+</body>
+</html>
